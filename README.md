@@ -58,5 +58,5 @@ Predicted Label: Virginica
 This project is licensed under the [MIT License](LICENSE).
 
 ## Autor
-Developed by [오동호]
+Developed by [오동호](https://github.com/ror-orn-ro)
 ---
